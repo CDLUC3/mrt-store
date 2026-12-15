@@ -54,7 +54,7 @@ phases:
   build:
     on-failure: ABORT
     commands:
-    # - mvn -ntp clean install -Ddocker.skip -DskipITs -Dmaven.test.skip=true
+    # - mvn -B -ntp clean install -Ddocker.skip -DskipITs -Dmaven.test.skip=true
     - mvn -B -ntp clean install
     - |
       if [[ "${BRANCHTAG}" == "main" ]]
